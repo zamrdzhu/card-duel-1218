@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a three-lane card battler</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="table" aria-label="Emberfall Duels card game table">
+  <section id="opponent-bar" class="hero-bar foe"></section>
+  <section id="foe-lanes" class="lane-row" aria-label="Opponent lanes"></section>
+  <section id="midline">
+    <div id="round-badge"></div>
+    <p id="message" role="status" aria-live="polite"></p>
+    <button id="end-turn" type="button">End Turn ⏎</button>
+  </section>
+  <section id="your-lanes" class="lane-row" aria-label="Your lanes"></section>
+  <section id="player-zone">
+    <div id="player-bar" class="hero-bar you"></div>
+    <div id="hand" aria-label="Your hand"></div>
+    <div id="hint">Click a card, then a lane.<br>Keys 1–6 pick · A S D play<br>Space ends your turn</div>
+  </section>
+  <div id="floaters" aria-hidden="true"></div>
+  <section id="overlay" hidden></section>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
